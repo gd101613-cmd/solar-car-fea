@@ -1,0 +1,23 @@
+# Isotropic material database (SI units).
+# Values are typical handbook numbers. VERIFY against your supplier datasheet
+# before relying on results. PRs with sourced values are very welcome.
+aluminum_6061_T6:
+  E: 68.9e9          # Pa
+  nu: 0.33
+  density: 2700      # kg/m^3
+  yield_strength: 276e6
+  source: "typical handbook value"
+
+steel_4130_normalized:
+  E: 205e9
+  nu: 0.29
+  density: 7850
+  yield_strength: 435e6
+  source: "typical handbook value"
+
+cfrp_quasi_isotropic_placeholder:
+  E: 55e9
+  nu: 0.30
+  density: 1550
+  yield_strength: 600e6   # treat as a failure-strength placeholder
+  source: "PLACEHOLDER - replace with your laminate test data; real CFRP is orthotropic"

@@ -1,0 +1,12 @@
+title: Cantilever beam validation
+material: aluminum_6061_T6
+geometry:        # metres
+  length: 0.5
+  width: 0.03
+  height: 0.02
+mesh:
+  nx: 40
+  ny: 3
+  nz: 3
+load:
+  tip_force_z: -500.0   # N, total, applied on the free end
